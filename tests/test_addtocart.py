@@ -2,7 +2,7 @@ import pytest
 import time
 from pages.search_page import SearchPage
 from pages.login_page import LoginPage
-import pages.add_to_cart_page
+from pages.addtocart_page import AddToCartPage
 from utils.test_runner import create_driver
 from data.test_data import VALID_DATA, SEARCH_KEYWORDS
 from utils.assertions import assert_true
@@ -14,7 +14,6 @@ class TestAddToCart:
 
         self.search_page = SearchPage(self.driver)
         self.login_page = LoginPage(self.driver)
-        from pages.addtocart_page import AddToCartPage
         self.add_to_cart_page = AddToCartPage(self.driver)
 
     def teardown_method(self):
